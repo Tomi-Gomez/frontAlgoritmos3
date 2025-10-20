@@ -17,7 +17,7 @@ export interface CashResponse extends CashRequest {}
   providedIn: 'root'
 })
 export class CashService {
-  private apiUrl = 'http://localhost:8080/api/cash';
+  private apiUrl = 'https://backalgoritmos.onrender.com/api/cash';
 
   constructor(private http: HttpClient) {}
 

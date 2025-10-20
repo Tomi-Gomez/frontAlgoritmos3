@@ -7,7 +7,7 @@ import { CashResponse } from './cash.service';
   providedIn: 'root'
 })
 export class SaleServiceService {
-  private baseUrl = 'http://localhost:8080/api/sale';
+  private baseUrl = 'https://backalgoritmos.onrender.com/api/sale';
 
   constructor(private http: HttpClient) {}
 
